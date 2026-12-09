@@ -50,12 +50,18 @@
 
 > Apresente o documento: que produto descreve, para quem foi escrito e como está organizado. Indique as convenções usadas, por exemplo a forma de identificar os requisitos (`RF-xx`, `RNF-xx`) e outros aspetos relevantes.
 
+Este documento apresenta a nossa aplicação de gestão de uma Biblioteca Municipal e os seus requisitos. Está dividido em várias secções e os requisitos são identificados por RF (funcionais) e RNF (não funcionais). Destina-se à equipa de desenvolvimento e aos docentes.
+
+
+
 
 <a id="ambito"></a>
 
 ### 1.1 Âmbito
 
 > Descreva em poucos parágrafos o produto a desenvolver e o seu objetivo: o que faz, para quem, e que benefícios traz. Indique também o que **não** faz parte do âmbito (por exemplo, pagamentos ou backoffice web). Relacione o âmbito com os work packages do grupo.
+
+A aplicação serve para facilitar a gestão da biblioteca, permitindo gerir livros, leitores, empréstimos, reservas e avaliações. Será utilizada por leitores e bibliotecários. Os pagamentos e o backoffice web não fazem parte do projeto.
 
 
 <a id="problema"></a>
@@ -64,11 +70,14 @@
 
 > Descreva, por palavras vossas, o problema do cliente que a aplicação resolve: a situação atual, as dificuldades que levam o cliente a querer a aplicação e os objetivos de negócio. Não copiem o enunciado. Se o produto substitui um sistema existente (por exemplo, um processo em papel), digam qual.
 
+Atualmente, a biblioteca utiliza papel para gerir os livros e empréstimos, o que torna o processo mais lento e complicado. A aplicação pretende simplificar essa gestão e reduzir os erros.
+
 
 <a id="referencias"></a>
 
 ### 1.3 Referências
 
+Enunciado do Projeto PDMIII 2026/2027.
 
 ---
 
