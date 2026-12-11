@@ -73,6 +73,32 @@ Enunciado do Projeto PDMIII 2026/2027.
 
 ---
 
+
+
+- Ator principal: Leitor.
+- Pré-condições: O leitor está autenticado e possui uma reserva ativa.
+- Pós-condição: A reserva é cancelada e o seu estado é atualizado no sistema.
+- Requisitos: Gestão de reservas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <a id="atores"></a>
 
 ## 2. Atores

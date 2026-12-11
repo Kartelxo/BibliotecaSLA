@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="casos-uso-biblioteca" name="Casos de Uso">
-        <mxGraphModel dx="845" dy="477" grid="1" gridSize="11" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1014" dy="572" grid="1" gridSize="11" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -31,7 +31,7 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="3XifJd3Mn39wuX2ZKWT0-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Actor" vertex="1">
-                    <mxGeometry height="60" width="30" x="462" y="260" as="geometry"/>
+                    <mxGeometry height="60" width="30" x="385" y="489" as="geometry"/>
                 </mxCell>
                 <mxCell id="3XifJd3Mn39wuX2ZKWT0-104" edge="1" parent="1" source="3XifJd3Mn39wuX2ZKWT0-15" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="3XifJd3Mn39wuX2ZKWT0-50">
                     <mxGeometry relative="1" as="geometry"/>
@@ -64,7 +64,7 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="3XifJd3Mn39wuX2ZKWT0-15" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Funcuinário /&lt;br&gt;Bibliotecário" vertex="1">
-                    <mxGeometry height="60" width="30" x="1144" y="759" as="geometry"/>
+                    <mxGeometry height="60" width="30" x="1155" y="694" as="geometry"/>
                 </mxCell>
                 <mxCell id="3XifJd3Mn39wuX2ZKWT0-46" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillStyle=auto;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;gradientColor=none;" value="Pesquisa / consultar catálogo" vertex="1">
                     <mxGeometry height="70" width="130" x="745" y="178" as="geometry"/>

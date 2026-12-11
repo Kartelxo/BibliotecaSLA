@@ -1,0 +1,208 @@
+<mxfile host="65bd71144e">
+    <diagram id="1ovyRSNEmr5z-csDUSQi" name="Página-1">
+        <mxGraphModel dx="1372" dy="2155" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-05&amp;nbsp;Consultar disponibilidade de exemplares" vertex="1">
+                    <mxGeometry height="410" width="600" x="90" y="750" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-2" parent="9tYSg_7tfj_0K2NWNy_j-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Leitor (Client)&lt;/li&gt;&lt;li&gt;Ator secundário: Funcionário / Bicliotecário&lt;br&gt;&lt;/li&gt;&lt;li&gt;Pré-condições: O utilizador está autenticado; o livro existe no catálogo.&lt;br&gt;&lt;/li&gt;&lt;li&gt;Pós-condição: A disponibilidade dos exemplares é apresentada ao utilizador.&lt;/li&gt;&lt;li&gt;Requisitos: consulta do catálogo e informação atualizada dos exemplares.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-3" parent="9tYSg_7tfj_0K2NWNy_j-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O utilizador seleciona um livro catálogo.&lt;/li&gt;&lt;li&gt;&lt;p&gt;O utilizador escolhe a opção «Consultar disponibilidade».&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;O sistema consulta os exemplares associados ao livro.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;O sistema verifica o estado de cada exemplar&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;O sistema apresenta a quantidade de exemplares disponíveis e indisponíveis&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;O utilizador consulta a informação apresentada.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-4" parent="9tYSg_7tfj_0K2NWNy_j-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-9" parent="9tYSg_7tfj_0K2NWNy_j-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-10" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-01 Cancela reserva" vertex="1">
+                    <mxGeometry height="410" width="600" x="80" y="-1120" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-11" parent="9tYSg_7tfj_0K2NWNy_j-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Leitor.&lt;/li&gt;&lt;li&gt;Pré-condições: O leitor está autenticado e possui uma reserva ativa.&lt;/li&gt;&lt;li&gt;Pós-condição: A reserva é cancelada e o seu estado é atualizado no sistema.&lt;/li&gt;&lt;li&gt;Requisitos: Gestão de reservas.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-12" parent="9tYSg_7tfj_0K2NWNy_j-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O leitor acede à secção «As minhas reservas».&lt;/li&gt;&lt;li&gt;O sistema apresenta a lista de reservas do leitor.&lt;/li&gt;&lt;li&gt;O leitor seleciona a reserva que pretende cancelar.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O leitor carrega no botão «Cancelar reserva».&lt;/li&gt;&lt;li&gt;O sistema solicita a confirmação do cancelamento.&lt;/li&gt;&lt;li&gt;O leitor confirma a operação.&lt;/li&gt;&lt;li&gt;O sistema cancela a reserva e atualiza o seu estado.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-13" parent="9tYSg_7tfj_0K2NWNy_j-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-14" parent="9tYSg_7tfj_0K2NWNy_j-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-15" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-02 Pesquisa / consultar catálogo&amp;nbsp;" vertex="1">
+                    <mxGeometry height="410" width="600" x="80" y="-650" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-16" parent="9tYSg_7tfj_0K2NWNy_j-15" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Leitor.&lt;/li&gt;&lt;li&gt;Pré-condições: O leitor tem acesso à aplicação.&lt;/li&gt;&lt;li&gt;Pós-condição: Os resultados da pesquisa são apresentados ao leitor.&lt;/li&gt;&lt;li&gt;Requisitos: Consulta e pesquisa do catálogo.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-17" parent="9tYSg_7tfj_0K2NWNy_j-15" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O leitor acede à secção «Catálogo».&lt;/li&gt;&lt;li&gt;O leitor introduz o título, autor ou palavra-chave do livro.&lt;/li&gt;&lt;li&gt;O leitor carrega no botão «Pesquisar».&lt;/li&gt;&lt;li&gt;O sistema pesquisa os livros existentes no catálogo.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma lista de resultados.&lt;/li&gt;&lt;li&gt;O leitor seleciona um livro.&lt;/li&gt;&lt;li&gt;O sistema apresenta os detalhes do livro, incluindo título, autor, descrição e outras informações disponíveis.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-18" parent="9tYSg_7tfj_0K2NWNy_j-15" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-19" parent="9tYSg_7tfj_0K2NWNy_j-15" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-20" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-03 Consultar disponibilidade de exemplares" vertex="1">
+                    <mxGeometry height="410" width="600" x="80" y="-190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-21" parent="9tYSg_7tfj_0K2NWNy_j-20" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Ator principal: Leitor.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pré-condições: O leitor está autenticado.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pós-condição: A lista de empréstimos do leitor é apresentada.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Requisitos: Consulta do histórico e estado dos empréstimos.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-22" parent="9tYSg_7tfj_0K2NWNy_j-20" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;O leitor acede à secção «Os meus empréstimos».&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;O sistema identifica o leitor autenticado.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;O sistema consulta os empréstimos associados ao leitor.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta a lista de empréstimos.&lt;/li&gt;&lt;li&gt;O leitor seleciona um empréstimo.&lt;/li&gt;&lt;li&gt;O sistema apresenta os detalhes do empréstimo, incluindo livro, data de levantamento, data prevista de devolução e estado.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="180" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-23" parent="9tYSg_7tfj_0K2NWNy_j-20" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-24" parent="9tYSg_7tfj_0K2NWNy_j-20" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-25" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-04 — Reservar livro" vertex="1">
+                    <mxGeometry height="410" width="600" x="80" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-26" parent="9tYSg_7tfj_0K2NWNy_j-25" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Leitor.&lt;/li&gt;&lt;li&gt;Pré-condições: O leitor está autenticado e o livro existe no catálogo.&lt;/li&gt;&lt;li&gt;Pós-condição: A reserva do livro é registada no sistema.&lt;/li&gt;&lt;li&gt;Requisitos: Gestão de reservas e disponibilidade de exemplares.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-27" parent="9tYSg_7tfj_0K2NWNy_j-25" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O leitor acede ao catálogo.&lt;/li&gt;&lt;li&gt;O leitor seleciona o livro que pretende reservar.&lt;/li&gt;&lt;li&gt;O sistema apresenta os detalhes e a disponibilidade do livro.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O leitor carrega no botão «Reservar».&lt;/li&gt;&lt;li&gt;O sistema verifica se o leitor pode efetuar a reserva.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema regista a reserva.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação ao leitor.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-28" parent="9tYSg_7tfj_0K2NWNy_j-25" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-29" parent="9tYSg_7tfj_0K2NWNy_j-25" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-30" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-06 — Consultar / registar multa" vertex="1">
+                    <mxGeometry height="410" width="600" x="90" y="1210" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-31" parent="9tYSg_7tfj_0K2NWNy_j-30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Funcionário / Bibliotecário.&lt;/li&gt;&lt;li&gt;Ator secundário: Leitor.&lt;/li&gt;&lt;li&gt;Pré-condições: O utilizador está autenticado; existe um empréstimo associado ao leitor.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Pós-condição: A multa é consultada ou registada no sistema.&lt;/li&gt;&lt;li&gt;Requisitos: Gestão e consulta de multas.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-32" parent="9tYSg_7tfj_0K2NWNy_j-30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;O funcionário acede à secção «Multas».&lt;/span&gt;&lt;/li&gt;&lt;li&gt;O sistema apresenta a lista de multas registadas.&lt;/li&gt;&lt;li&gt;O funcionário pesquisa ou seleciona um leitor.&lt;/li&gt;&lt;li&gt;O sistema apresenta as multas associadas ao leitor.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário seleciona a opção «Registar multa».&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário introduz os dados da multa.&lt;/li&gt;&lt;li&gt;O sistema valida os dados introduzidos.&lt;/li&gt;&lt;li&gt;O sistema regista a multa.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-33" parent="9tYSg_7tfj_0K2NWNy_j-30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-34" parent="9tYSg_7tfj_0K2NWNy_j-30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-36" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-07 — Pesquisar / consultar catálogo" vertex="1">
+                    <mxGeometry height="410" width="600" x="90" y="1650" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-37" parent="9tYSg_7tfj_0K2NWNy_j-36" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Funcionário / Bibliotecário.&lt;/li&gt;&lt;li&gt;Pré-condições: O funcionário está autenticado.&lt;/li&gt;&lt;li&gt;Pós-condição: Os resultados da pesquisa são apresentados.&lt;/li&gt;&lt;li&gt;Requisitos: Consulta e pesquisa do catálogo.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-38" parent="9tYSg_7tfj_0K2NWNy_j-36" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O funcionário acede à secção «Catálogo».&lt;/li&gt;&lt;li&gt;O funcionário introduz o título, autor ou palavra-chave do livro.&lt;/li&gt;&lt;li&gt;O funcionário carrega no botão «Pesquisar».&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema pesquisa os livros existentes no catálogo.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta uma lista de resultados.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário seleciona um livro.&lt;/li&gt;&lt;li&gt;O sistema apresenta os detalhes do livro, incluindo título, autor, categoria e exemplares associados.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-39" parent="9tYSg_7tfj_0K2NWNy_j-36" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="190" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-40" parent="9tYSg_7tfj_0K2NWNy_j-36" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="180" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-41" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-08 — Gerir livros e exemplares" vertex="1">
+                    <mxGeometry height="410" width="600" x="850" y="-1120" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-42" parent="9tYSg_7tfj_0K2NWNy_j-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Funcionário / Bibliotecário.&lt;/li&gt;&lt;li&gt;Pré-condições: O funcionário está autenticado.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Pós-condição: Os livros ou exemplares são adicionados, atualizados ou removidos do sistema.&lt;/li&gt;&lt;li&gt;Requisitos: Gestão do catálogo e dos exemplares.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-43" parent="9tYSg_7tfj_0K2NWNy_j-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O funcionário acede à secção «Gerir livros e exemplares».&lt;/li&gt;&lt;li&gt;O sistema apresenta a lista de livros existentes.&lt;/li&gt;&lt;li&gt;O funcionário seleciona uma operação: adicionar, editar ou remover livro.&lt;/li&gt;&lt;li&gt;Se pretender adicionar um livro, o funcionário introduz os dados do livro.&lt;/li&gt;&lt;li&gt;O sistema valida os dados introduzidos.&lt;/li&gt;&lt;li&gt;O sistema regista o novo livro.&lt;/li&gt;&lt;li&gt;O funcionário pode selecionar o livro e gerir os exemplares associados.&lt;/li&gt;&lt;li&gt;O sistema atualiza a informação dos livros e exemplares.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="240" width="600" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-44" parent="9tYSg_7tfj_0K2NWNy_j-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-45" parent="9tYSg_7tfj_0K2NWNy_j-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-46" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-09 — Gerir autores e categorias" vertex="1">
+                    <mxGeometry height="410" width="600" x="850" y="-670" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-47" parent="9tYSg_7tfj_0K2NWNy_j-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Funcionário / Bibliotecário.&lt;/li&gt;&lt;li&gt;Pré-condições: O funcionário está autenticado.&lt;/li&gt;&lt;li&gt;Pós-condição: Os autores ou categorias são adicionados, atualizados ou removidos.&lt;/li&gt;&lt;li&gt;Requisitos: Gestão de autores e categorias do catálogo.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-48" parent="9tYSg_7tfj_0K2NWNy_j-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O funcionário acede à secção «Gerir autores e categorias».&lt;/li&gt;&lt;li&gt;O sistema apresenta a lista de autores e categorias existentes.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário seleciona a operação que pretende realizar: adicionar, editar ou remover.&lt;/li&gt;&lt;li&gt;O funcionário introduz ou altera os dados.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema valida os dados introduzidos.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema regista as alterações.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="220" width="600" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-49" parent="9tYSg_7tfj_0K2NWNy_j-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-50" parent="9tYSg_7tfj_0K2NWNy_j-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-51" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-10 — Registar devolução" vertex="1">
+                    <mxGeometry height="410" width="600" x="850" y="-230" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-52" parent="9tYSg_7tfj_0K2NWNy_j-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Ator principal: Funcionário / Bibliotecário.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pré-condições: O funcionário está autenticado; existe um empréstimo ativo associado ao exemplar.&amp;nbsp;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pós-condição: A devolução é registada e o estado do exemplar é atualizado.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Requisitos: Gestão de empréstimos e devoluções.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-53" parent="9tYSg_7tfj_0K2NWNy_j-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O funcionário acede à secção «Registar devolução».&lt;/li&gt;&lt;li&gt;O funcionário pesquisa o empréstimo através do leitor ou do exemplar.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta os empréstimos ativos.&lt;/li&gt;&lt;li&gt;O funcionário seleciona o empréstimo correspondente.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário confirma a devolução.&lt;/li&gt;&lt;li&gt;O sistema regista a data da devolução.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema atualiza o estado do empréstimo.&lt;/li&gt;&lt;li&gt;O sistema atualiza a disponibilidade do exemplar.&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="220" width="600" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-54" parent="9tYSg_7tfj_0K2NWNy_j-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-55" parent="9tYSg_7tfj_0K2NWNy_j-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-57" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-11 — Gerir leitores" vertex="1">
+                    <mxGeometry height="410" width="600" x="850" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-58" parent="9tYSg_7tfj_0K2NWNy_j-57" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Ator principal: Funcionário / Bibliotecário.&lt;/li&gt;&lt;li&gt;Pré-condições: O funcionário está autenticado.&lt;/li&gt;&lt;li&gt;Pós-condição: Os dados do leitor são adicionados, atualizados ou removidos.&lt;/li&gt;&lt;li&gt;Requisitos: Gestão de leitores.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-59" parent="9tYSg_7tfj_0K2NWNy_j-57" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;O funcionário acede à secção «Gerir leitores».&lt;/li&gt;&lt;li&gt;O sistema apresenta a lista de leitores registados.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário seleciona uma operação: adicionar, editar ou remover leitor.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Se pretender adicionar um leitor, introduz os seus dados pessoais.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema valida os dados introduzidos.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema regista o novo leitor.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta uma mensagem de confirmação.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="220" width="600" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-60" parent="9tYSg_7tfj_0K2NWNy_j-57" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-61" parent="9tYSg_7tfj_0K2NWNy_j-57" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-62" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-12 — Consultar empréstimo e histórico" vertex="1">
+                    <mxGeometry height="410" width="600" x="850" y="650" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-63" parent="9tYSg_7tfj_0K2NWNy_j-62" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Ator principal: Funcionário / Bibliotecário&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pré-condições: O funcionário está autenticado&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pós-condição: A informação dos empréstimos e respetivo histórico é apresentada.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Requisitos: Consulta e histórico de empréstimos.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-64" parent="9tYSg_7tfj_0K2NWNy_j-62" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;1. O funcionário acede à secção «Empréstimos e histórico».&lt;/li&gt;&lt;li&gt;O sistema apresenta os empréstimos registados.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário pesquisa um empréstimo através do nome do leitor ou do livro.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta os resultados da pesquisa.&lt;/li&gt;&lt;li&gt;O funcionário seleciona um empréstimo.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta os detalhes do empréstimo, incluindo leitor, livro, data de levantamento, data prevista de devolução e estado.&lt;/li&gt;&lt;li&gt;O funcionário consulta o histórico de empréstimos associado ao leitor.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="220" width="600" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-65" parent="9tYSg_7tfj_0K2NWNy_j-62" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-66" parent="9tYSg_7tfj_0K2NWNy_j-62" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-67" parent="1" style="text;whiteSpace=wrap;" value="UC-13 — Registar empréstimo" vertex="1">
+                    <mxGeometry height="40" width="200" x="1480" y="1080" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-68" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;align=left;" value="UC-12 — Consultar empréstimo e histórico" vertex="1">
+                    <mxGeometry height="410" width="600" x="850" y="1110" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-69" parent="9tYSg_7tfj_0K2NWNy_j-68" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Ator principal: Funcionário / Bibliotecário&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pré-condições: O funcionário está autenticado&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Pós-condição: A informação dos empréstimos e respetivo histórico é apresentada.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Requisitos: Consulta e histórico de empréstimos.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+                    <mxGeometry height="120" width="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-70" parent="9tYSg_7tfj_0K2NWNy_j-68" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;ol&gt;&lt;li&gt;1. O funcionário acede à secção «Empréstimos e histórico».&lt;/li&gt;&lt;li&gt;O sistema apresenta os empréstimos registados.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O funcionário pesquisa um empréstimo através do nome do leitor ou do livro.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta os resultados da pesquisa.&lt;/li&gt;&lt;li&gt;O funcionário seleciona um empréstimo.&amp;nbsp;&lt;/li&gt;&lt;li&gt;O sistema apresenta os detalhes do empréstimo, incluindo leitor, livro, data de levantamento, data prevista de devolução e estado.&lt;/li&gt;&lt;li&gt;O funcionário consulta o histórico de empréstimos associado ao leitor.&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="220" width="600" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-71" parent="9tYSg_7tfj_0K2NWNy_j-68" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ATOR E CONDIÇÃO" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="9tYSg_7tfj_0K2NWNy_j-72" parent="9tYSg_7tfj_0K2NWNy_j-68" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FLUXO PRINCIPAL" vertex="1">
+                    <mxGeometry height="30" width="130" x="220" y="160" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

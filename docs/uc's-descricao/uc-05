@@ -1,0 +1,14 @@
+UC-05 — Consultar disponibilidade de exemplares
+ATOR E CONDIÇÕES
+- Ator principal: Leitor (Cliente).
+- Ator secundário: Funcionário / Bibliotecário.
+- Pré-condições: O utilizador está autenticado; o livro existe no catálogo.
+- Pós-condição: A disponibilidade dos exemplares é apresentada ao utilizador.
+- Requisitos: Consulta do catálogo e informação atualizada dos exemplares.
+FLUXO PRINCIPAL
+1. O utilizador seleciona um livro no catálogo.
+2. O utilizador escolhe a opção «Consultar disponibilidade».
+3. O sistema consulta os exemplares associados ao livro.
+4. O sistema verifica o estado de cada exemplar.
+5. O sistema apresenta a quantidade de exemplares disponíveis e indisponíveis.
+6. O utilizador consulta a informação apresentada.
